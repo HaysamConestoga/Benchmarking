@@ -1,0 +1,6 @@
+train: ./data/train
+val: ./data/test    
+nc: 20
+names: ['car', 'horse', 'person', 'bicycle', 'cat', 'dog', 'train',
+       'aeroplane', 'diningtable', 'tvmonitor', 'chair', 'bird', 'bottle',
+       'motorbike', 'pottedplant', 'boat', 'sofa', 'sheep', 'cow', 'bus']
